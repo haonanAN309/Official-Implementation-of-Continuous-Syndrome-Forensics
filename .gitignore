@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints, weights, and model assets
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+weights/
+candidate_weights/
+training/experiments/paired/transformer_assets/
+
+# Datasets, outputs, and experiment logs
+datasets/
+inputs/
+output_*/
+results_*/
+demo*/
+*.log
+*.jsonl
+*.npz
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
